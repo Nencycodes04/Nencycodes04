@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Nency
 
-<!--
-**Nencycodes04/Nencycodes04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a 2nd-year Computer Science student passionate about learning software development and building real projects.
 
-Here are some ideas to get you started:
+ Skills
+- Python  
+- Java  
+- HTML / CSS  
+- Git  
+- Problem-solving  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I’m Working On
+- Building small projects to improve my skills
+- Preparing for my placement year
+- Learning GitHub and version control
+
+
+
